@@ -2,9 +2,9 @@
 
 # 🔴 SAMUEL SILVA
 
-### `</> Desenvolvedor Web` · `🎮 Game Designer`
+### `</> Desenvolvedor Web`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2800&pause=900&color=FF3434&center=true&vCenter=true&width=650&lines=Bem-vindo+ao+meu+portf%C3%B3lio!;Transformando+ideias+em+c%C3%B3digo;Web+Development+%7C+Game+Design" alt="Apresentação animada do portfólio" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2800&pause=900&color=FF3434&center=true&vCenter=true&width=650&lines=Bem-vindo+ao+meu+portf%C3%B3lio!;Desenvolvedor+Web" alt="Apresentação animada do portfólio" />
 
 ![Tema](https://img.shields.io/badge/ESTILO-VERMELHO_%26_PRETO-BB1111?style=for-the-badge&labelColor=111111)
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-FF3333?style=for-the-badge&labelColor=111111)
@@ -19,16 +19,16 @@
 
 ## 🔥 SOBRE O PROJETO
 
-Este é meu **portfólio pessoal**, criado para apresentar minhas habilidades, meus projetos e minha evolução em **desenvolvimento web** e **criação de jogos**.
+Este é meu **portfólio pessoal**, criado para apresentar minhas habilidades, meus projetos e minha evolução em **desenvolvimento web**.
 
-O visual combina **fundo escuro**, **detalhes vermelhos** e elementos inspirados no universo gamer.
+O visual combina **fundo escuro** e **detalhes vermelhos**.
 
 ## ⚡ DESTAQUES
 
 | 🎯 Recurso | 📝 Descrição |
 | :--- | :--- |
-| 🎨 **Visual gamer** | Identidade escura com detalhes em vermelho. |
-| 💻 **Apresentação** | Destaque para desenvolvimento web e game design. |
+| 🎨 **Visual** | Identidade escura com detalhes em vermelho. |
+| 💻 **Apresentação** | Destaque para desenvolvimento web. |
 | 📱 **Responsividade** | Layout pensado para diferentes tamanhos de tela. |
 | 🧩 **Habilidades** | Tecnologias e conhecimentos em desenvolvimento. |
 | 🚀 **Projetos** | Espaço para mostrar trabalhos e novas criações. |
@@ -43,18 +43,20 @@ O visual combina **fundo escuro**, **detalhes vermelhos** e elementos inspirados
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=111111)
 
-**Outras tecnologias que estou aprendendo:**
+**Outras tecnologias que utilizo nos meus projetos:**
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=111111)
-![Unity](https://img.shields.io/badge/Unity-FFFFFF?style=for-the-badge&logo=unity&logoColor=white&labelColor=111111)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white&labelColor=111111)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
-> 💡 **Nota:** Node.js e Unity fazem parte dos meus estudos, mas não são necessários para visualizar este site estático.
+> 💡 **Nota:** este site é estático, então não é necessário instalar nada para visualizá-lo.
 
 ## 👾 QUEM ESTÁ POR TRÁS DO CÓDIGO?
 
-**Samuel Silva** — estudante de Programação Web, interessado em criar sites, aplicações e experiências interativas. Também desenvolvo ideias para jogos, incluindo o projeto **AVANTROX**.
+**Samuel Silva** — estudante de Programação Web, interessado em criar sites e aplicações.
 
 ## 📡 CONTATO
 
@@ -69,7 +71,5 @@ O visual combina **fundo escuro**, **detalhes vermelhos** e elementos inspirados
 ---
 
 ### ❤️ OBRIGADO PELA VISITA!
-
-**`< Transformando ideias em código, um projeto de cada vez. />`**
 
 </div>
